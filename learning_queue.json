@@ -19,7 +19,7 @@
       "priority": 2,
       "depth": 0,
       "attempts": 0,
-      "status": "pending",
+      "status": "completed",
       "parent_slug": null
     },
     {
@@ -41,6 +41,16 @@
       "attempts": 0,
       "status": "pending",
       "parent_slug": "python-async-taskgroup-patterns"
+    },
+    {
+      "slug": "fastapi-async-unit-of-work-transactional-outbox",
+      "topic": "Implementing an async Unit of Work with transactional outbox and idempotent command handlers in FastAPI clean architecture",
+      "category": "backend-architecture",
+      "priority": 3,
+      "depth": 1,
+      "attempts": 0,
+      "status": "pending",
+      "parent_slug": "fastapi-clean-architecture-repository"
     }
   ]
 }

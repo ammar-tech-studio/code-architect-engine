@@ -1,16 +1,24 @@
 {
-  "updated_at": "2026-11-16T20:43:15.712004+00:00",
-  "total_skills": 1,
+  "updated_at": "2026-11-27T05:58:11.711817+00:00",
+  "total_skills": 2,
   "total_error_fixes": 1,
   "provider_stats": [
     {
       "provider_used": "openrouter/openrouter/free",
       "status": "completed",
-      "cnt": 1,
-      "avg_sec": 84.5
+      "cnt": 2,
+      "avg_sec": 73.495
     }
   ],
   "recent_runs": [
+    {
+      "topic_slug": "fastapi-clean-architecture-repository",
+      "status": "completed",
+      "attempts": 1,
+      "provider_used": "openrouter/openrouter/free",
+      "duration_sec": 62.49,
+      "created_at": "2026-11-27T05:58:08.263442+00:00"
+    },
     {
       "topic_slug": "python-async-taskgroup-patterns",
       "status": "completed",
